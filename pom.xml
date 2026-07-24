@@ -70,7 +70,7 @@
         <nexus-staging-maven-plugin.version>1.6.13</nexus-staging-maven-plugin.version>
         <maven-javadoc-plugin.version>3.4.1</maven-javadoc-plugin.version>
         <maven-source-plugin.version>3.2.1</maven-source-plugin.version>
-        <license-maven-plugin.version>4.1</license-maven-plugin.version>
+        <license-maven-plugin.version>5.1.1</license-maven-plugin.version>
         <maven-resolver.version>1.9.2</maven-resolver.version>
 
         <!-- Sonar -->
